@@ -13,6 +13,7 @@ For the hosts in the lab, we'll want the following:
   - Set the Comodo EDR Service to Automatic + start it
 - [ ] MS Visual Studio 2022 Community edition
   - I tested via [this release](https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=Release&version=VS2022)
+  - Configure however you can with basic needs to compile EDRSandBlast (from GH, see above)
   - [ ] LNK on desktop
 - [ ] Filebeat installed
   - [ ] Monitoring `C:\ProgramData\edrsvc\log\output_events\*` and directing to the Ubuntu ELK server via the server's IP address (see below)
