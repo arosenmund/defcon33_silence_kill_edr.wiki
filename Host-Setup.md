@@ -9,6 +9,8 @@ For the hosts in the lab, we'll want the following:
 - [ ] `pasvc` service **disabled**
 - [ ] OpenEDR 2.5.1 installed
   - See [OpenEDR-Installation-2.5.1-Win64.msi](https://github.com/ComodoSecurity/openedr/releases/download/release-2.5.1/OpenEDR-Installation-2.5.1-Win64.msi)
+  - Run installer
+  - Set the Comodo EDR Service to Automatic + start it
 - [ ] MS Visual Studio 2022 Community edition
   - I tested via [this release](https://c2rsetup.officeapps.live.com/c2r/downloadVS.aspx?sku=community&channel=Release&version=VS2022)
   - [ ] LNK on desktop
