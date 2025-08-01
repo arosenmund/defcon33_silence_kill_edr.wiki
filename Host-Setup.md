@@ -14,6 +14,7 @@ For the hosts in the lab, we'll want the following:
   - [ ] LNK on desktop
 - [ ] Filebeat installed
   - [ ] Monitoring `C:\ProgramData\edrsvc\log\output_events\*` and directing to the Ubuntu ELK server via the server's IP address (see below)
+  - See [SettingFileBeat.md](https://github.com/ComodoSecurity/openedr/blob/main/getting-started/SettingFileBeat.md)
 - On Desktop:
   - [ ] GH clone of [EDRSandblast](https://github.com/wavestone-cdt/EDRSandblast) - master
   - [ ] Folder labeled "BYOVD" including the 3 drivers noted here:
