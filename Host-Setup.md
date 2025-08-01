@@ -19,6 +19,7 @@ For the hosts in the lab, we'll want the following:
     - Specifically `EDRSandblast_CLI`
   - [ ] LNK on desktop
 - [ ] Filebeat installed
+  - Tested w/Filebeat 9.1.0 (from [here](https://artifacts.elastic.co/downloads/beats/filebeat/filebeat-9.1.0-windows-x86_64.msi))
   - [ ] Monitoring `C:\ProgramData\edrsvc\log\output_events\*` and directing to the Ubuntu ELK server via the server's IP address (see below)
   - See [SettingFileBeat.md](https://github.com/ComodoSecurity/openedr/blob/main/getting-started/SettingFileBeat.md)
 - On Desktop:
@@ -33,9 +34,9 @@ For the hosts in the lab, we'll want the following:
 
 **Installed:**
 - [ ] Elastic Stack 8.x
-  - Elasticsearch: Tested w/8.18
-  - Kibana: Tested w/XXX
-  - Logstash: Tested w/XXX
+  - Elasticsearch
+  - Kibana
+  - Logstash
 - [ ] Logstash configured to receive logs from Filebeat from Windows host (see above)
   - tl;dr `C:\ProgramData\edrsvc\log\output_events\*` from the Windows host should hit `edrsvc` index
 - [ ] Kibana index named `edrsvc` pointing to the Elastic data set `edrsvc`
