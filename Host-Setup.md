@@ -4,6 +4,8 @@ For the hosts in the lab, we'll want the following:
 
 **OS:** Enterprise preferred (Pro OK)
 
+**Important:** The Windows VM needs to be able to access the internet
+
 **Installed:**
 - [ ] Windows Defender **disabled**
 - [ ] `pasvc` service **disabled**
